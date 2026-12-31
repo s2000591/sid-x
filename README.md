@@ -2,7 +2,7 @@
 
 Open **7 SID-X → BITS** and enable SID-X. Raise RAM LEVEL and BIT MIX on the sounding part and try XOR, SPIN, MIRROR or WRAP. See [the command reference](docs/sid-x.md).
 
-Independent experimental branch based on 0.7.0. See [SID-X design and host sync](docs/sid-x.md).
+Independent plugin, forked from [Sid](https://github.com/s2000591/sid) 0.7.0. See [SID-X design and host sync](docs/sid-x.md).
 
 **0.7.0** adds a [keyboard pattern editor](docs/pattern.md) for up to nine independent voices on three SID chips, with optional per-chip MS-20 low-pass filters. Try Trio Loiste, 6 PATTERN, DEMO and F5.
 
@@ -143,7 +143,7 @@ both products share a repository. Never fall back to the latest Sid build.
 ## Building
 
 ```
-git clone --recursive --branch kehitys/sid-x-kellot https://github.com/s2000591/sid
+git clone --recursive https://github.com/s2000591/sid-x
 cd sid
 cmake -B build -A x64
 cmake --build build --config Release
