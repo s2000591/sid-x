@@ -1,4 +1,6 @@
-# SID-X 0.12.0
+# SID-X 0.13.0
+
+**0.13.0** adds the **Kuikka LP** filter at the end of the FILTER A and B type lists and makes the plugin lighter: the chip resampler takes about half the time it did. The sound is unchanged: 209 of 211 test renders are bit-identical, and VCS3 differs by less than −129 dB. If you have drawn DAW automation for the filter **type**, check it, because the list is one longer. Not yet tried in a DAW.
 
 Open **7 SID-X → BITS** and enable SID-X. Raise RAM LEVEL and BIT MIX on the sounding part and try XOR, SPIN, MIRROR or WRAP. See [the command reference](docs/sid-x.md).
 
